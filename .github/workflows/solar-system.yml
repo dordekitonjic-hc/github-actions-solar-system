@@ -81,6 +81,7 @@ jobs:
   dev-deploy:
     runs-on: ubuntu-latest
     environment: development
+    needs: docker
     steps:
       - name: Install kubernetes cluster
         uses: helm/kind-action@v1
